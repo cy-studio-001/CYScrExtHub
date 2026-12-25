@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "mxlpzhbxfwl50l",
+  "slug": "cyscrhub-ai",
+  "name": "CYSCRHUB AI",
+  "description": "CYSCRHUB AI 为 scratch 提供 AI 对话支持。支持接入兼容 OpenAI 协议的API进行AI调用，支持流式输出、上下文管理与状态监控。轻量安全，助你轻松为项目添加智能互动体验。",
+  "status": "published",
+  "hidden": false,
+  "category": [
+    "实用",
+    "AI",
+    "网络"
+  ],
+  "is_cyso": false,
+  "is_repost": false,
+  "original_author": "",
+  "doc_url": "",
+  "author_id": 1,
+  "author_name_snapshot": "cy_studio",
+  "version": "1.0.0",
+  "current": "1.0.0.js",
+  "files": [
+    {
+      "name": "1.0.0.js",
+      "version": "1.0.0",
+      "size": 17632,
+      "sha": "e9af635c1f2b6c3f5736d51f7b20fe3692491afe",
+      "at": "2026-12-13T10:47:43.895Z"
+    }
+  ],
+  "created_at": "2026-12-13T10:47:43.895Z",
+  "updated_at": "2026-12-13T10:49:18.752Z",
+  "cover": "cover.webp",
+  "published_at": "2026-12-13T10:49:18.752Z"
+}

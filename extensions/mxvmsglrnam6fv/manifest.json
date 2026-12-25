@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "mxvmsglrnam6fv",
+  "slug": "mmo-collaboration",
+  "name": "MMO-Collaboration",
+  "description": "MMO-Collaboration\r\n利用协作服务器PeerJS实现，支持大多数MMO功能，较其他MMO连接更快\r\n采用MIT开源协议",
+  "status": "disuse",
+  "hidden": false,
+  "category": [
+    "实用",
+    "网络",
+    "运算",
+    "游戏",
+    "多媒体"
+  ],
+  "is_cyso": false,
+  "is_repost": false,
+  "original_author": "",
+  "doc_url": "",
+  "author_id": 50,
+  "author_name_snapshot": "B-ASKET",
+  "version": "1.0.0",
+  "current": "1.0.0.js",
+  "files": [
+    {
+      "name": "1.0.0.js",
+      "version": "1.0.0",
+      "size": 32359,
+      "sha": "8267bca0e8270df498a9ace533a2cffad7d9645b",
+      "at": "2026-12-20T09:15:58.880Z"
+    }
+  ],
+  "created_at": "2026-12-20T09:15:58.880Z",
+  "updated_at": "2026-12-25T14:05:33.284Z",
+  "cover": "cover.webp",
+  "review": {
+    "submitted_at": "2026-12-20T09:15:58.880Z",
+    "submitted_by": 50,
+    "is_rereview": false,
+    "rereview_note": ""
+  },
+  "disuse": {
+    "at": "2026-12-25T14:05:33.284Z",
+    "by": 1,
+    "reason": "修复 toWsUrl 语法错误导致的无法使用问题",
+    "kind": "rejected"
+  }
+}
